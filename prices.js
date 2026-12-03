@@ -15,16 +15,16 @@ const DAILY_PRICE = {
   buyLump: 612000,
 
   // 손님이 파실 때 · 검인 골드바 1돈
-  sellGoldbar: 595000,
+  sellGoldbar: 597000,
 
   // 손님이 파실 때 · 18K 1돈
-  sell18k: 436000,
+  sell18k: 442000,
 
   // 손님이 파실 때 · 14K 1돈
-  sell14k: 339000,
+  sell14k: 343000,
 
   // 손님이 사실 때 · 실버바 1kg 판매가
-  silverBuy: 2050000
+  silverBuy: 2090000
 
 };
 

@@ -18,13 +18,13 @@ const DAILY_PRICE = {
   sellGoldbar: 617000,
 
   // 손님이 파실 때 · 18K 1돈
-  sell18k: 455000,
+  sell18k: 456000,
 
   // 손님이 파실 때 · 14K 1돈
-  sell14k: 353000,
+  sell14k: 354000,
 
   // 손님이 사실 때 · 실버바 1kg 판매가
-  silverBuy: 2100000
+  silverBuy: 2120000
 
 };
 

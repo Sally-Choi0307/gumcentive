@@ -18,7 +18,7 @@ const DAILY_PRICE = {
   sellGoldbar: 615000,
 
   // 손님이 파실 때 · 18K 1돈
-  sell18k: 456000,
+  sell18k: 455000,
 
   // 손님이 파실 때 · 14K 1돈
   sell14k: 354000,

@@ -24,7 +24,7 @@ const DAILY_PRICE = {
   sell14k: 356000,
 
   // 손님이 사실 때 · 실버바 1kg 판매가
-  silverBuy: 2190000
+  silverBuy: 2170000
 
 };
 

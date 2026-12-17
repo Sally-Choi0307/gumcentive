@@ -12,7 +12,7 @@ const DAILY_PRICE = {
    asOf: "2026-12-16T14:53:00+09:00",
 
   // 손님이 사실 때 · 24K 순금 덩어리 1돈
-  buyLump: 632000,
+  buyLump: 635000,
 
   // 손님이 파실 때 · 검인 골드바 1돈
   sellGoldbar: 613000,

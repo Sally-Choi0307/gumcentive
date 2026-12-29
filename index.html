@@ -1219,7 +1219,7 @@ section {
 </div>
 <div class="gp-main buy">
 <label>
-          24K 순금 덩어리 1돈 기준
+          24K 순금 골드바 10돈 기준
          </label>
 <strong>
 <span id="buyMain1">
@@ -2108,12 +2108,13 @@ function updateDailyPrice() {
     return;
   }
   const p = DAILY_PRICE;
-const buy1 = p.buyLump + 5000;
-const buy3 = buy1 - 3000;
-const buy5 = buy1 - 6000;
-const buy10 = buy1 - 10000;
+// 기준가(24K 순금 골드바 10돈 기준, 1돈당)에서 규격별 1돈당 판매가를 계산합니다.
+const buy10 = p.buyLump;
 const buy20 = buy10;
 const buy100 = buy10;
+const buy5 = buy10 + 5000;
+const buy3 = buy10 + 8000;
+const buy1 = buy10 + 11000;
   const values = {
     buyMain1:num(p.buyLump), buy1Unit:krw(buy1), buy1Total:krw(buy1),
     buy3Unit:krw(buy3), buy3Total:krw(buy3*3),
@@ -2123,8 +2124,8 @@ const buy100 = buy10;
     buy100Unit:krw(buy100), buy100Total:krw(buy100*100/3.75),
     silverBuy:krw(p.silverBuy), silverSell:krw(p.silverBuy-100000),
     sellMain:num(p.sellGoldbar), sellGoldbar:krw(p.sellGoldbar),
-   sellLump:krw(p.sellGoldbar-3000), sellRing:krw(p.sellGoldbar-9000),
-   sellNecklace:krw(p.sellGoldbar-11000), sell18k:krw(p.sell18k), sell14k:krw(p.sell14k)
+   sellLump:krw(p.sellGoldbar-2000), sellRing:krw(p.sellGoldbar-8000),
+   sellNecklace:krw(p.sellGoldbar-10000), sell18k:krw(p.sell18k), sell14k:krw(p.sell14k)
   };
   Object.entries(values).forEach(([id,value]) => {if(el(id)) el(id).textContent = value;});
 }
